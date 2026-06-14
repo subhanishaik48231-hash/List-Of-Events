@@ -1,0 +1,27 @@
+body {
+  background-color: black;
+  color: whitesmoke;
+  font-family: verdana;
+}
+
+h1 {
+  color: aqua;
+  font-size: 30px;
+  text-align: center;
+}
+h2 {
+  color: brown;
+}
+ul > li {
+  color: hotpink;
+}
+ol > li {
+  color: chartreuse;
+}
+dt {
+  color: blueviolet;
+}
+dd {
+  color: yellow;
+  text-align: justify;
+}
